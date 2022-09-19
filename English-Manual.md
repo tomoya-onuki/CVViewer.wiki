@@ -2,13 +2,13 @@
 ### 1.1. Loading Data
 1. In "File" tab, Drop files or Click to select from folder.
   
-   <img src="https://github.com/tomoya-onuki/cvviewer/blob/master/img/01_en.png" width="60%">  
+   <img src="https://github.com/tomoya-onuki/cvviewer/blob/master/img/01.png" width="60%">  
 
 ### 1.2. Averaging
 1. In "Data" tab, Tick check boxs to average.
 2. Click to "Averaging" button. Be able to set labels.
 
-   <img src="https://github.com/tomoya-onuki/cvviewer/blob/master/img/02_en.png" width="60%">
+   <img src="https://github.com/tomoya-onuki/cvviewer/blob/master/img/02.png" width="60%">
 
 3. The chart are displayed. 
 
@@ -22,7 +22,7 @@
 5. Set labels of title and axes.
 6. Set ranges of axes
   
-   <img src="https://github.com/tomoya-onuki/cvviewer/blob/master/img/03_en.png" width="60%">
+   <img src="https://github.com/tomoya-onuki/cvviewer/blob/master/img/03.png" width="60%">
    
    *Graphs are mosaicked.
 
@@ -34,7 +34,7 @@
 2. Select line type.
 3. If necessary, Show / hide peak values, grid line and legend.
 
-   <img src="https://github.com/tomoya-onuki/cvviewer/blob/master/img/04_en.png" width="60%">
+   <img src="https://github.com/tomoya-onuki/cvviewer/blob/master/img/04.png" width="60%">
 
 <br><br>
 
@@ -216,7 +216,7 @@ You can save a graph in two formats.
 <br><br><br>
 
 
-## 9. Shortcut key
+## 9. Shortcut
 | Function | windows | mac |
 | :--- | :--- | :--- |
 | Loading File | Alt + o | Option + o |
@@ -236,6 +236,15 @@ You can save a graph in two formats.
 <br><br><br>
 
 ## Release Note
+- ver3.3 (2022/ 8/22) 
+  - Change the design of the scale on the axis
+  - Change the width of the tick marks
+  - Margins can be edited
+- ver3.0 (2022/ 8/18) 
+  - Text style can be edited
+  - Labels can be moved
+- ver2.1 (8/16/2022) 
+  - shortcut function
 - ver2.0 (2022/ 8/16) 
   - Short cut key.
   - Can set index notation and significant figures for axes.
