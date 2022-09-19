@@ -52,7 +52,7 @@ Load the saved json file (.cvv.json) in the "File tab" to reproduce the graph.
 
 <br><br><br>
 
-### 2. Loading Files
+## 2. Loading Files
 
 Two types of files can be read: measurement data and JSON data created with this tool.
 
