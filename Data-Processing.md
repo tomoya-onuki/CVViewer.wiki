@@ -1,4 +1,3 @@
-# Data Processing
 This function primarily averages the data.
 A graph is also created at the time of averaging.
 
