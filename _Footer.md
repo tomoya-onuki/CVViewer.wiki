@@ -1,0 +1,1 @@
+_(c) 2022 Tomoya Onuki._
