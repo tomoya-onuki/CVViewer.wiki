@@ -23,7 +23,7 @@ Click on the `▼` button to view the files included in the data set.
 
 <br>
   
-### 4.5. Changing the stacking order
+## Changing the stacking order
 The stacking order in the graph is the same as the order from the top of the dataset list. You can change the order by pressing the `↓` and `↑` buttons. You can also reverse the order by pressing the `↓↑` buttons at the bottom.
 
 <br>
