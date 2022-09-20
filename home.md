@@ -10,5 +10,3 @@ A tool for visualizing electrochemical measurement data called cyclic voltammetr
 
 ## CVViewerとは
 サイクリックボルタンメトリー (cyclic voltammetry, CV) という電気化学計測によって得られたデータを可視化するためのツールです。サイクリックボルタンメトリーとは応答電流を測定する手法であり、電気化学分野において最も基本的かつ多用される測定法です。
-
-(c) 2022 Tomoya Onuki.
