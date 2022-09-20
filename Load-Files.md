@@ -1,5 +1,3 @@
-# Loading Files
-
 Two types of files can be read: measurement data and JSON data created with this tool.
 
 The only supported measurement data are text files (.txt) that have been measured and exported by ALS Electrochemical Analyzer Model 800D (BAS).。
