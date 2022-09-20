@@ -1,3 +1,5 @@
+[Japenese](./クイックスタート)
+
 # Loading Data
 1. In "File" tab, Drop files or Click to select from folder.
   
