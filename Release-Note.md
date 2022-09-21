@@ -1,4 +1,6 @@
 ### English 
+- ver4.1 (9/21/2022)
+  - Save as csv file for use with Microsoft Excel, etc.
 - ver4.0 (2022/ 9/21)
   - Can specify format when loading files
   - Batch averaging when loading files
@@ -23,6 +25,8 @@
 Translated with www.DeepL.com/Translator (free version)
 
 ### Japanese 
+- ver4.1 (2022/ 9/21)
+  - csvファイルで保存しMicrosoft Excelなどで利用できる
 - ver4.0 (2022/ 9/21)
   - ファイル読み込み時にフォーマットを指定できる
   - ファイル読み込み時に一括で平均化できる
