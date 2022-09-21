@@ -1,4 +1,7 @@
 ### English 
+- ver4.0 (2022/ 9/21)
+  - Can specify format when loading files
+  - Batch averaging when loading files
 - ver3.3 (2022/ 8/22) 
   - Change the design of the axis scale.
   - Change the width of the tick marks
@@ -20,6 +23,9 @@
 Translated with www.DeepL.com/Translator (free version)
 
 ### Japanese 
+- ver4.0 (2022/ 9/21)
+  - ファイル読み込み時にフォーマットを指定できる
+  - ファイル読み込み時に一括で平均化できる
 - ver3.3 (2022/ 8/22) 
   - 軸の目盛りのデザインを変更できる
   - 目盛りの幅を変更できる
