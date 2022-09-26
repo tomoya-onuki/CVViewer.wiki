@@ -1,4 +1,6 @@
 ### English 
+- ver4.2 (2022/ 9/26)
+  - Maximum and minimum significant figures can be specified individually.
 - ver4.1 (9/21/2022)
   - Save as csv file for use with Microsoft Excel, etc.
   - Can specify format when loading files
@@ -26,6 +28,8 @@
 Translated with www.DeepL.com/Translator (free version)
 
 ### Japanese 
+- ver4.2 (2022/ 9/26)
+  - 最大最小の有効数字を個別で指定できる
 - ver4.1 (2022/ 9/21)
   - csvファイルで保存しMicrosoft Excelなどで利用できる
   - ファイル読み込み時にフォーマットを指定できる
